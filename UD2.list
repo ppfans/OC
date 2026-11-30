@@ -40,3 +40,5 @@ DOMAIN-SUFFIX,steamcontent.com
 # DOMAIN-SUFFIX,smtp.gmail.com
 DOMAIN-SUFFIX,wx.qlogo.cn
 DOMAIN-SUFFIX,zdmimg.com
+# 字节跳动提供的移动安全与风控组件
+DOMAIN-SUFFIX,volces.com
