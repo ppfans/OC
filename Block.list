@@ -36,7 +36,7 @@ DOMAIN,googleads.g.doubleclick.net
 DOMAIN,clients3.google.com
 DOMAIN,csi.gstatic.com:443
 DOMAIN,firestore.googleapis.com
-# DOMAIN,firebaseremoteconfig.googleapis.com #in-app purchase
+# DOMAIN,firebaseremoteconfig.googleapis.com in-app purchase
 DOMAIN,firebase-settings.crashlytics.com
 DOMAIN-SUFFIX,doubleclick.net
 # other
